@@ -44,6 +44,7 @@
 
 | Project | What it does | Tools |
 |---|---|---|
+| [**Customer Churn Prediction**](https://github.com/Harriet-ngomo/Customer-Churn-Prediction) | Predicts which telecom customers are likely to leave so retention teams can step in early (0.90 recall on churners, explained with SHAP) | Python, CatBoost, SMOTE, SHAP, Streamlit |
 | [**Taxpayer Risk Classification**](https://github.com/Harriet-ngomo/Taxpayer-Risk-Classification) | Flags high-risk taxpayers so audit teams know which cases to review first (0.94 ROC-AUC, 0.93 recall on the high-risk class) | Python, scikit-learn, Random Forest, SMOTE |
 | [**Geospatial Imaging for Crop Suitability**](https://github.com/Harriet-ngomo/Geospatioal-imaging-for-crop-suitability) | Uses NDVI, soil, rainfall and pH data to support agricultural planning | Python, XGBoost, Random Forest, CNN, Streamlit |
 | [**Skin Disease Detection**](https://github.com/Harriet-ngomo/Skin_Disease_Detection_Project) | Classifies skin conditions from images, as a learning project on access to care in rural areas | Python, TensorFlow, CNN |
