@@ -1,5 +1,5 @@
 <h1 align="center" style="font-weight: normal;">
-  👋 Hey there, I'm <strong>Harriet Ngomo</strong>!
+  Hey there, I'm <strong>Harriet Ngomo</strong>!
 </h1>
 
 <h3 align="center">
@@ -18,19 +18,19 @@
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="">
 
-## 🙋‍♀️ About Me
+## About Me
 
-- 👩🏽‍💻 I'm a data scientist with a background in economics and statistics, and I love finding the story behind the numbers
-- 🔍 I enjoy taking messy, raw data and turning it into something people can understand and use
-- 🌍 I care about using data for good, especially in financial inclusion, public policy and everyday livelihoods
-- 🎓 BSc in Economics and Statistics, with data science training at **Moringa School** and **ALX Africa**
-- 💡 Ask me about **data analysis, credit risk modelling, public finance, machine learning, Python or SQL**
-- 📨 Reach me at: **harrietngomo@gmail.com**
-- 📍 Nairobi, Kenya
+-  I'm a data scientist with a background in economics and statistics, and I love finding the story behind the numbers
+-  I enjoy taking messy, raw data and turning it into something people can understand and use
+-  I care about using data for good, especially in financial inclusion, public policy and everyday livelihoods
+-  BSc in Economics and Statistics, with data science training at **Moringa School** and **ALX Africa**
+-  Ask me about **data analysis, credit risk modelling, public finance, machine learning, Python or SQL**
+-  Reach me at: **harrietngomo@gmail.com**
+-  Nairobi, Kenya
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="">
 
-## 🔭 What I Work On
+##  What I Work On
 
 - **Credit risk and income models** built with XGBoost and Random Forest on customer transaction data
 - **SMS parsing** that turns raw, unstructured messages into structured data
@@ -40,7 +40,7 @@
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="">
 
-## 🚀 Featured Projects
+## Featured Projects
 
 | Project | What it does | Tools |
 |---|---|---|
@@ -49,11 +49,11 @@
 | [**Skin Disease Detection**](https://github.com/Harriet-ngomo/Skin_Disease_Detection_Project) | Classifies skin conditions from images, as a learning project on access to care in rural areas | Python, TensorFlow, CNN |
 | [**Real Estate Analysis: Mexico & Brazil**](https://github.com/Harriet-ngomo/Real-estate-analysis-mexico-brazil) | Explores regional differences, price distributions and market drivers | Exploratory and geospatial analysis |
 
-📂 More projects, including Power BI and Tableau dashboards, are on my [**data science portfolio**](https://www.datascienceportfol.io/harrietngomo).
+More projects, including Power BI and Tableau dashboards, are on my [**data science portfolio**](https://www.datascienceportfol.io/harrietngomo).
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="">
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <img align="right" alt="Woman coding at her desk" width="45%" src="coding-lady.svg">
 
@@ -103,7 +103,7 @@
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="">
 
-## 💻 Technical Skills
+## Technical Skills
 
 | Data Core | Programming | ML/Stats | Databases & Cloud | Data Tools | Visualization |
 |---|---|---|---|---|---|
@@ -117,13 +117,13 @@
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="">
 
-## 🐍 My Contributions
+##  My Contributions
 
 ![Contribution snake](https://github.com/Harriet-ngomo/Harriet-ngomo/blob/output/github-snake.svg)
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="">
 
-## 💬 Quote
+##  Quote
 
 ![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
