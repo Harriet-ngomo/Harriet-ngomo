@@ -37,7 +37,6 @@
 - **Fraud monitoring** with SQL and AWS CloudWatch, reported monthly
 - **Survey data quality**, from CAPI data collection to validation checks
 
-<sub>My professional work uses confidential data, so that code isn't public. The projects below are.</sub>
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="">
 
